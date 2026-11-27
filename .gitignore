@@ -1,0 +1,9 @@
+/node_modules/
+/dist/
+/output/
+/ref_frames/
+/video_1.mp4
+/ref_contact_sheet.png
+*.log
+.DS_Store
+Thumbs.db

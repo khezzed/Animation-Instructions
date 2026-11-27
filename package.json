@@ -1,0 +1,25 @@
+{
+  "name": "rainbow-garden-marble",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "capture:audit": "node scripts/capture.mjs --mode=audit",
+    "capture:final": "node scripts/capture.mjs --mode=final",
+    "synth:audio": "node scripts/synth-audio.mjs",
+    "encode": "node scripts/encode.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "playwright": "^1.65.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
